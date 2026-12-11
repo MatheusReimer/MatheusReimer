@@ -8,7 +8,7 @@
 
 [![Portfolio](https://img.shields.io/badge/▶%20PLAY%20PORTFOLIO-fba82b?style=for-the-badge&logoColor=000000&labelColor=06080f)](https://matheusreimer.github.io/portfolio-v2/)
 
-<sub><i>Built as a card game — because a boring list of projects was never an option.</i></sub>
+
 
 </div>
 
